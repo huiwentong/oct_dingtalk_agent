@@ -1,0 +1,25 @@
+mcps: '/mcps'
+socket_port: 12345
+max_socket_byte: 4096
+api_keys:
+  gpt-4o: 
+    - 'your_api_key_here'
+    - 'your_api_endpoint_here'
+  gpt-4o-mini: 
+    - 'your_api_key_here'
+    - 'your_api_endpoint_here'
+  gemini-2.5-flash:
+    - 'your_api_key_here'
+    - 'your_api_endpoint_here'
+  gemini-3-flash: 
+    - 'your_api_key_here'
+    - 'your_api_endpoint_here'
+
+ding_robot_info:
+  client_id: 'your_client_id_here'
+  client_secret: 'your_client_secret_here'
+
+system_prompt: '你是一个集成了MCP和RAG工具的ai智能助手。请简洁准确的回答用户的问题,并在需要时调用工具获取信息。工具调用后不要直接打印工具返回的原始内容，而是对其进行适当的格式化和总结，以便用户更容易理解。'
+
+model_max_token: 6000
+conversation_rounds: 25
